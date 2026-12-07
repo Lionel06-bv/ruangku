@@ -1,0 +1,5 @@
+{
+    "{0} Tidak ada ruangan yang cocok|{1} :n ruangan ditemukan|[2,*] :n ruangan ditemukan": "{0} Tidak ada ruangan yang cocok|{1} :n ruangan ditemukan|[2,*] :n ruangan ditemukan",
+    "{0} belum ada ruangan|[1,*] :n ruangan": "{0} belum ada ruangan|[1,*] :n ruangan",
+    "{0} tidak ada jadwal|[1,*] :n jadwal": "{0} tidak ada jadwal|[1,*] :n jadwal"
+}
